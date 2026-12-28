@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Builders — Week 6 + 7 Setup Guide
 ## Python + Virtual Environment + OpenAI API Key + `.env`
 
@@ -654,3 +655,6 @@ Our Python program sends a request to another service and gets a response
 ```
 
 Keeping these separate makes projects easier to understand, debug, and share safely.
+=======
+# test1
+>>>>>>> 86f4de6947c03f7d8955e3d9659d894613292620

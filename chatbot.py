@@ -1,12 +1,26 @@
+import streamlit as st
 from pathlib import Path
 from dotenv import load_dotenv
+
+st.title ("Pokemon Expert Chatbot")
+prompt = st.text_input("Ask me anything about Pokemon! (Type 'quit' to exit or 'reset' to start over)")
 import os
 
-env_path = Path(__file__).parent / ".env"
 
-load_dotenv(env_path)
 
-if os.getenv("OPENAI_API_KEY"):
-    print("API key loaded!")
-else:
-    print("API key NOT found.")
+if prompt:
+
+    st.session_state.messages.append({
+            "role": "user",
+            "content": prompt
+        })
+    st.chat_message("user").write(prompt)
+
+    response = "Hello! I got your message."
+
+    st.chat_message("assistant").write(response)
+
+    st.session_state.messages.append({
+            "role": "assistant",
+            "content": response
+        })
